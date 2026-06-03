@@ -1,0 +1,14 @@
+1. Dataset is synthetic — zero missing values, uniform categorical distributions, 
+   all students placed at Placement_Status=1.
+
+2. Top 3 predictors of High_Salary: AI_ML_Skill_Level (0.296), 
+   Internships (0.269), CGPA (0.259).
+
+3. Categorical features (Gender, College_Tier, Specialization) show ~0.50 
+   High_Salary rate across all groups — zero predictive signal.
+
+4. DSA/LeetCode/GitHub metrics near zero correlation — surprising given 
+   real-world hiring patterns, confirms synthetic generation.
+
+5. Target variable engineered from Salary_LPA median split (12.43 LPA) 
+   due to Placement_Status being constant (all 1s).
